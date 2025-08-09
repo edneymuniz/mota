@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MOTA Windows & Doors</title>
+  <meta name="description" content="Instalação e substituição de janelas e portas com qualidade, rapidez e acabamento premium. Solicite um orçamento.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --teal:#1e9a92;
+      --amber:#f2b10b;
+      --charcoal:#2c2c2c;
+      --ink:#1a1a1a;
+      --bg:#f7f7f9;
+      --white:#fff;
+      --radius:14px;
+      --shadow:0 10px 25px rgba(0,0,0,.08);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0; font-family:Poppins, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; color:var(--ink); background:var(--bg)}
+    a{color:inherit; text-decoration:none}
+    img{max-width:100%; display:block}
+    .container{width:min(1100px, 92%); margin-inline:auto}
+    .topbar{background:linear-gradient(100deg, var(--teal), var(--amber)); color:var(--white);}
+    .topbar .container{display:flex; align-items:center; gap:18px; padding:10px 0; font-size:.95rem}
+    .topbar a{display:flex; align-items:center; gap:8px}
+    .topbar .spacer{flex:1}
+    header{background:var(--white); position:sticky; top:0; z-index:20; box-shadow:0 2px 12px rgba(0,0,0,.05);}
+    .brand{display:flex; align-items:center; gap:14px; padding:12px 0}
+    .brand img{width:56px; height:56px; border-radius:50%; box-shadow:var(--shadow)}
+    .brand h1{font-size:1.4rem; margin:0; font-weight:700; letter-spacing:.4px}
+    .cta{margin-left:auto; display:flex; gap:10px}
+    .btn{padding:12px 18px; border-radius:999px; font-weight:600; cursor:pointer; border:none}
+    .btn-primary{background:var(--teal); color:var(--white)}
+    .btn-primary:hover{opacity:.92}
+    .btn-ghost{background:transparent; border:2px solid var(--teal); color:var(--teal)}
+    .btn-ghost:hover{background:rgba(30,154,146,.08)}
+    .hero{background:radial-gradient(1200px 500px at 90% -10%, rgba(242,177,11,.22), transparent 50%), radial-gradient(900px 500px at -10% -10%, rgba(30,154,146,.18), transparent 50%); padding:48px 0 22px;}
+    .hero-card{background:var(--white); border-radius:var(--radius); box-shadow:var(--shadow); display:grid; grid-template-columns: 1.1fr 1fr; gap:22px; padding:22px;}
+    .hero h2{font-size:2rem; margin:.2rem 0 10px}
+    .pill{display:inline-block; background:rgba(242,177,11,.15); color:#714f00; padding:6px 12px; border-radius:999px; font-weight:600; font-size:.9rem}
+    .hero p{margin:0 0 16px; line-height:1.5}
+    .hero .kpis{display:flex; gap:16px; flex-wrap:wrap; margin-top:10px}
+    .kpi{background:#f1faf9; border:1px solid #e4f3f1; border-radius:12px; padding:12px 14px; text-align:center; min-width:120px}
+    .kpi b{display:block; font-size:1.2rem}
+    section{padding:48px 0}
+    h3{font-size:1.6rem; margin:0 0 18px}
+    .grid{display:grid; gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .card{background:var(--white); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow)}
+    .card h4{margin:0 0 8px}
+    .badge{display:inline-block; padding:6px 10px; font-size:.8rem; border-radius:10px; background:#fff6e0; color:#7a4b00; margin-top:8px}
+    .portfolio img{border-radius:12px; box-shadow:var(--shadow)}
+    .portfolio .note{font-size:.9rem; color:#555}
+    .contact{background:linear-gradient(100deg, #fff, #fff 50%, #fff7e6); border-top:4px solid rgba(242,177,11,.35);}
+    .contact-wrap{display:grid; grid-template-columns: 1fr 1fr; gap:22px}
+    .contact .card p{margin:.4rem 0}
+    .social{display:flex; gap:12px; margin-top:10px}
+    .social a{background:var(--charcoal); color:#fff; padding:10px 12px; border-radius:10px; font-weight:600}
+    .social a:hover{opacity:.9}
+    form input, form textarea{width:100%; padding:12px 14px; border-radius:10px; border:1px solid #dcdcdc; outline:none; font:inherit; background:#fff;}
+    form textarea{min-height:120px; resize:vertical}
+    form .row{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+    form button{margin-top:10px}
+    footer{padding:22px 0 36px; text-align:center; color:#666}
+    @media (max-width:900px){
+      .hero-card{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:1fr}
+      .contact-wrap{grid-template-columns:1fr}
+      .cta{margin:12px 0 8px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar" aria-label="Informações rápidas de contato">
+    <div class="container">
+      <span>📍 Londres e região</span>
+      <div class="spacer"></div>
+      <a href="tel:+447563285972" aria-label="Ligar para MOTA">📞 +44 7000 000 000</a>
+      <a href="https://wa.me/447563285972?text=Olá%20MOTA,%20gostaria%20de%20um%20orçamento." target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="mailto:contact@mota-windows.co.uk">✉️ contact@mota-windows.co.uk</a>
+    </div>
+  </div>
+  <header>
+    <div class="container" style="display:flex; align-items:center; gap:14px;">
+      <div class="brand">
+        <img src="assets/logo-mota.jpg" alt="Logo MOTA Windows & Doors">
+        <h1>MOTA Windows & Doors</h1>
+      </div>
+      <div class="cta">
+        <a class="btn btn-ghost" href="#portfolio">Ver Portfólio</a>
+        <a class="btn btn-primary" href="#contato">Pedir Orçamento</a>
+      </div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="container">
+      <div class="hero-card" role="region" aria-label="Destaque">
+        <div>
+          <span class="pill">Janelas & Portas • PVC • Alumínio • Madeira</span>
+          <h2>Acabamento premium, instalação rápida e preço justo.</h2>
+          <p>Somos especialistas em <b>substituição e instalação</b> de janelas e portas. Trabalhamos com materiais de alta performance térmica e acústica.</p>
+          <div class="kpis">
+            <div class="kpi"><b>10+</b> anos de experiência</div>
+            <div class="kpi"><b>🌟🌟🌟🌟🌟</b> clientes satisfeitos</div>
+            <div class="kpi"><b>48h</b> orçamento rápido</div>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <a class="btn btn-primary" href="#contato">Fale conosco</a>
+            <a class="btn btn-ghost" href="https://wa.me/447563285972?text=Olá%20MOTA,%20quero%20um%20orçamento." target="_blank" rel="noopener">WhatsApp agora</a>
+          </div>
+        </div>
+        <div>
+          <img src="assets/portfolio.jpg" alt="Trabalhos recentes de janelas e portas" style="border-radius:12px;">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="servicos">
+    <div class="container">
+      <h3>O que fazemos</h3>
+      <div class="grid cols-3">
+        <div class="card">
+          <h4>Substituição completa</h4>
+          <p>Troca de janelas/portas antigas por modelos modernos com excelente vedação, segurança e estética.</p>
+          <span class="badge">PVC • Alumínio • Madeira</span>
+        </div>
+        <div class="card">
+          <h4>Vidros e acabamento</h4>
+          <p>Vidros duplos/triplos, foscos/decorativos e ferragens de qualidade para durabilidade e conforto.</p>
+          <span class="badge">Térmico e acústico</span>
+        </div>
+        <div class="card">
+          <h4>Manutenção & reparos</h4>
+          <p>Correções de ajuste, vedação, dobradiças, fechaduras e substituição de painéis.</p>
+          <span class="badge">Atendimento rápido</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h3>Portfólio</h3>
+      <div class="grid">
+        <img src="assets/portfolio.jpg" alt="Galeria de projetos MOTA">
+      </div>
+      <p class="note">Mais fotos em breve. Envie suas medidas pelo WhatsApp para um orçamento personalizado.</p>
+    </div>
+  </section>
+  <section id="contato" class="contact">
+    <div class="container contact-wrap">
+      <div class="card">
+        <h3>Fale com a MOTA</h3>
+        <p>📞 <a href="tel:+447563285972">+44 7000 000 000</a></p>
+        <p>💬 <a href="https://wa.me/447563285972?text=Olá%20MOTA,%20gostaria%20de%20um%20orçamento." target="_blank" rel="noopener">WhatsApp</a></p>
+        <p>✉️ <a href="mailto:contact@mota-windows.co.uk">contact@mota-windows.co.uk</a></p>
+        <p>📍 Londres e região</p>
+        <div class="social" aria-label="Mídias sociais">
+          <a href="https://www.instagram.com/motawindows?igsh=bzlydGVhaXFncDNy" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          <a href="https://www.facebook.com/share/158SY2kvfv/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+          <a href="https://www.tiktok.com/@seuusuario" target="_blank" rel="noopener" aria-label="TikTok">TikTok</a>
+          <a href="https://www.linkedin.com/company/seuusuario" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Peça um orçamento</h3>
+        <form name="orcamento" onsubmit="enviarMensagem(event)">
+          <div class="row">
+            <input required type="text" name="nome" placeholder="Seu nome">
+            <input required type="tel" name="telefone" placeholder="Telefone/WhatsApp">
+          </div>
+          <input required type="email" name="email" placeholder="Email">
+          <textarea name="mensagem" placeholder="Descreva o serviço desejado (medidas, tipo de material, prazo etc.)"></textarea>
+          <button class="btn btn-primary" type="submit">Enviar por WhatsApp</button>
+        </form>
+        <small>Ao clicar, abriremos uma conversa no WhatsApp com a mensagem preenchida.</small>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="container">
+      © <span id="year"></span> MOTA Windows & Doors • Todos os direitos reservados.
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function enviarMensagem(e){
+      e.preventDefault();
+      const f = e.target;
+      const dados = { nome:f.nome.value.trim(), telefone:f.telefone.value.trim(), email:f.email.value.trim(), mensagem:f.mensagem.value.trim() };
+      const texto = `Olá MOTA!%0A%0A` +
+        `Nome: ${encodeURIComponent(dados.nome)}%0A` +
+        `Telefone: ${encodeURIComponent(dados.telefone)}%0A` +
+        `Email: ${encodeURIComponent(dados.email)}%0A%0A` +
+        `Pedido: ${encodeURIComponent(dados.mensagem || 'Quero um orçamento, por favor.')}`;
+      const numero = '447563285972';
+      window.open(`https://wa.me/${numero}?text=${texto}`, '_blank');
+    }
+  </script>
+</body>
+</html>
